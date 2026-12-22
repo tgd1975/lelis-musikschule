@@ -1,4 +1,4 @@
-# Schatzkarte
+# Lelis Musikschule
 
 Eine verschlüsselte Seite. Ohne Passwort ist hier nichts lesbar.
 
